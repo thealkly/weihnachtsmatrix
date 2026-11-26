@@ -1,0 +1,19 @@
+# Eigene Zugangsdaten, nie hochladen
+secrets.yaml
+
+# ESPHome-Build
+.esphome/
+**/.esphome/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Eigene Vorschaubilder von motive.py --preview (die Vorschau im Ordner output/ bleibt im Repo)
+vorschau*.png
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
