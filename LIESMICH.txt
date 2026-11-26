@@ -1,0 +1,36 @@
+Weihnachtsmatrix im Garten: Dateien zum Bauplan
+==============================================
+
+Alex Kly · alkly.de · YouTube @alkly
+
+Inhalt
+------
+weihnachtsmatrix-bauplan.pdf   der Bauplan mit allen Einstellungen
+weihnachtsmann.py              Weihnachtsmann, Presets 9 bis 11
+motive.py                      alle anderen Motive und Schnee
+wled-ledmap-19x20.json         LED-Map für das Raster 19 x 20
+wled-testbild-19x20.json       Testbild (Preset 25)
+fernbedienung-waveshare4.yaml  ESPHome-Konfiguration der Akku-Fernbedienung
+secrets-vorlage.yaml           Vorlage für deine secrets.yaml
+output/motive-19x20.png        Vorschau aller Motive
+
+So geht's
+---------
+1. Motive aufspielen (Python 3, keine Zusatzpakete nötig):
+     python3 weihnachtsmann.py --host <WLED-IP> --install
+     python3 motive.py --host <WLED-IP> --install
+   Vorschau als Bild (braucht Pillow):
+     python3 motive.py --preview vorschau.png
+
+2. LED-Map hochladen, danach WLED neu starten:
+     curl -F "data=@wled-ledmap-19x20.json;filename=/ledmap.json" http://<WLED-IP>/upload
+   Die Map passt nur zu meinem Raster (Start unten rechts, unterste Reihe 18 LEDs).
+   Kapitel 5 im Bauplan zeigt, wie du sie für deinen Rahmen erzeugst.
+
+3. Fernbedienung: IP-Adresse und Entity-Namen oben in der YAML anpassen,
+   secrets-vorlage.yaml ausfüllen und als secrets.yaml speichern.
+   Erstes Flashen per USB-C, danach OTA. In Home Assistant beim Gerät
+   "Diesem Gerät erlauben, Home-Assistant-Aktionen auszuführen" einschalten.
+
+Nachbau auf eigene Verantwortung. Es gelten die rechtlichen Hinweise im Bauplan.
+Die Code-Dateien darfst du für deine eigenen Projekte frei verwenden und anpassen.
