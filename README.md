@@ -53,6 +53,10 @@ Getestet mit WLED 0.15.1 auf einem Gledopto-Controller (ESP32), Stand 25. Novemb
    `fernbedienung-waveshare4.yaml` die Entity-Namen und Motive an deine Presets anpassen. Erstes Flashen per USB-C,
    danach per OTA.
 
+## 3D Druck Dateien sind Teil meiner Macherwerkstatt.
+Hier findest du mehr Infos, falls du Hilfe benötigst oder die 3D Druck Dateien:
+https://alkly.de/macherwerkstatt/
+
 ## Die Fallen, in die ich getappt bin
 
 - **LED-Map immer vollständig.** Liegt eine `ledmap.json` auf dem WLED, baut WLED 0.15 die Matrix beim Start nicht
